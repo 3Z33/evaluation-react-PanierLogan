@@ -1,0 +1,234 @@
+{
+  "conferences": [
+    {
+      "id": "conf-001",
+      "title": "L'Intelligence Artificielle en 2024",
+      "date": "2024-03-15",
+      "description": "Découvrez les dernières avancées en intelligence artificielle et leurs applications dans le monde réel. Cette conférence présentera les technologies les plus récentes et leurs impacts sur notre société.",
+      "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop",
+      "content": "L'intelligence artificielle révolutionne notre façon de vivre et de travailler. Cette conférence explorera les domaines clés : machine learning, deep learning, traitement du langage naturel, et vision par ordinateur. Nous discuterons également des enjeux éthiques et des perspectives d'avenir.",
+      "duration": "2h30",
+      "osMap": {
+        "addressl1": "Centre de Conférences Tech",
+        "addressl2": "123 Avenue de l'Innovation",
+        "postalCode": "75001",
+        "city": "Paris",
+        "coordinates": [2.3522, 48.8566]
+      },
+      "speakers": [
+        {
+          "firstname": "Marie",
+          "lastname": "Dubois"
+        },
+        {
+          "firstname": "Jean",
+          "lastname": "Martin"
+        }
+      ],
+      "stakeholders": [
+        {
+          "firstname": "Sophie",
+          "lastname": "Bernard",
+          "job": "Directrice Innovation",
+          "img": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face"
+        }
+      ],
+      "design": {
+        "mainColor": "#667eea",
+        "secondColor": "#764ba2"
+      }
+    },
+    {
+      "id": "conf-002",
+      "title": "Cybersécurité : Défis et Solutions",
+      "date": "2024-04-20",
+      "description": "Une conférence complète sur les menaces cybernétiques actuelles et les stratégies de protection. Experts et praticiens partageront leurs expériences et bonnes pratiques.",
+      "img": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=400&fit=crop",
+      "content": "La cybersécurité est devenue un enjeu majeur pour toutes les organisations. Cette conférence couvrira les sujets essentiels : menaces émergentes, techniques de protection, conformité réglementaire, et gestion des incidents. Des experts du domaine partageront leurs retours d'expérience.",
+      "duration": "3h00",
+      "osMap": {
+        "addressl1": "Auditorium Sécurité",
+        "addressl2": "456 Boulevard de la Protection",
+        "postalCode": "69000",
+        "city": "Lyon",
+        "coordinates": [4.8357, 45.7640]
+      },
+      "speakers": [
+        {
+          "firstname": "Pierre",
+          "lastname": "Leroy"
+        },
+        {
+          "firstname": "Anne",
+          "lastname": "Moreau"
+        },
+        {
+          "firstname": "Thomas",
+          "lastname": "Garcia"
+        }
+      ],
+      "stakeholders": [
+        {
+          "firstname": "Marc",
+          "lastname": "Petit",
+          "job": "Responsable Sécurité",
+          "img": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+        }
+      ],
+      "design": {
+        "mainColor": "#f56565",
+        "secondColor": "#e53e3e"
+      }
+    },
+    {
+      "id": "conf-003",
+      "title": "Développement Web Moderne",
+      "date": "2024-05-10",
+      "description": "Explorez les technologies web les plus récentes : React, Vue.js, Node.js, et les architectures modernes. Une conférence pratique avec démonstrations en direct.",
+      "img": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&h=400&fit=crop",
+      "content": "Le développement web évolue constamment avec de nouvelles technologies et frameworks. Cette conférence présentera les outils et méthodologies les plus efficaces pour créer des applications web performantes et maintenables. Inclut des sessions pratiques et des démonstrations.",
+      "duration": "4h00",
+      "osMap": {
+        "addressl1": "Espace Digital",
+        "addressl2": "789 Rue du Code",
+        "postalCode": "13000",
+        "city": "Marseille",
+        "coordinates": [5.3698, 43.2965]
+      },
+      "speakers": [
+        {
+          "firstname": "Lucas",
+          "lastname": "Rousseau"
+        },
+        {
+          "firstname": "Emma",
+          "lastname": "Lefevre"
+        }
+      ],
+      "stakeholders": [
+        {
+          "firstname": "David",
+          "lastname": "Simon",
+          "job": "Lead Developer",
+          "img": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+        }
+      ],
+      "design": {
+        "mainColor": "#48bb78",
+        "secondColor": "#38a169"
+      }
+    },
+    {
+      "id": "conf-004",
+      "title": "Cloud Computing et DevOps",
+      "date": "2024-06-05",
+      "description": "Découvrez les meilleures pratiques DevOps et les solutions cloud pour optimiser vos déploiements et améliorer la collaboration entre équipes.",
+      "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=400&fit=crop",
+      "content": "Le cloud computing et DevOps transforment la façon dont nous développons et déployons les applications. Cette conférence couvrira les plateformes cloud principales, les outils DevOps essentiels, et les stratégies d'automatisation pour accélérer le développement.",
+      "duration": "2h45",
+      "osMap": {
+        "addressl1": "Cloud Center",
+        "addressl2": "321 Avenue des Technologies",
+        "postalCode": "31000",
+        "city": "Toulouse",
+        "coordinates": [1.4442, 43.6047]
+      },
+      "speakers": [
+        {
+          "firstname": "Nicolas",
+          "lastname": "Blanc"
+        },
+        {
+          "firstname": "Julie",
+          "lastname": "Durand"
+        }
+      ],
+      "stakeholders": [
+        {
+          "firstname": "Alexandre",
+          "lastname": "Roux",
+          "job": "DevOps Engineer",
+          "img": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face"
+        }
+      ],
+      "design": {
+        "mainColor": "#4299e1",
+        "secondColor": "#3182ce"
+      }
+    },
+    {
+      "id": "conf-005",
+      "title": "Data Science et Big Data",
+      "date": "2024-07-12",
+      "description": "Plongez dans l'univers de la data science et découvrez comment extraire de la valeur des données massives. Outils, techniques et cas d'usage pratiques.",
+      "img": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop",
+      "content": "La data science révolutionne la prise de décision dans tous les secteurs. Cette conférence présentera les méthodologies, outils et techniques pour analyser efficacement les données massives et en extraire des insights actionnables.",
+      "duration": "3h30",
+      "osMap": {
+        "addressl1": "Data Hub",
+        "addressl2": "654 Boulevard de l'Analyse",
+        "postalCode": "59000",
+        "city": "Lille",
+        "coordinates": [3.0573, 50.6292]
+      },
+      "speakers": [
+        {
+          "firstname": "Camille",
+          "lastname": "Mercier"
+        },
+        {
+          "firstname": "Antoine",
+          "lastname": "Girard"
+        },
+        {
+          "firstname": "Sarah",
+          "lastname": "Lemoine"
+        }
+      ],
+      "stakeholders": [
+        {
+          "firstname": "Laurent",
+          "lastname": "Berger",
+          "job": "Data Scientist",
+          "img": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&h=100&fit=crop&crop=face"
+        }
+      ],
+      "design": {
+        "mainColor": "#ed8936",
+        "secondColor": "#dd6b20"
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "user-001",
+      "username": "admin",
+      "password": "password",
+      "type": "admin"
+    },
+    {
+      "id": "user-002",
+      "username": "user",
+      "password": "password",
+      "type": "user"
+    },
+    {
+      "id": "user-003",
+      "username": "marie.dubois",
+      "password": "password123",
+      "type": "user"
+    },
+    {
+      "id": "user-004",
+      "username": "pierre.leroy",
+      "password": "password123",
+      "type": "user"
+    },
+    {
+      "id": "user-005",
+      "username": "sophie.bernard",
+      "password": "password123",
+      "type": "admin"
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+/**
+ * Styles pour la page de détail de conférence
+ * Design moderne avec thème de couleur dynamique
+ */
+
+.conference-detail-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 2rem 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Bouton retour */
+.back-section {
+  margin-bottom: 2rem;
+}
+
+.back-link {
+  color: var(--main-color, #667eea);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background-color: rgba(102, 126, 234, 0.1);
+  transition: all 0.3s ease;
+}
+
+.back-link:hover {
+  background-color: rgba(102, 126, 234, 0.2);
+  transform: translateX(-5px);
+}
+
+/* En-tête de la conférence */
+.conference-header {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.conference-image-large {
+  height: 400px;
+  overflow: hidden;
+  position: relative;
+}
+
+.conference-image-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.conference-header-content {
+  padding: 2rem;
+}
+
+.conference-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2d3748;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.2;
+}
+
+.conference-meta-large {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, var(--main-color), var(--second-color));
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.meta-icon {
+  font-size: 1.2rem;
+}
+
+.meta-text {
+  font-size: 1rem;
+}
+
+.conference-description-large {
+  font-size: 1.1rem;
+  color: #4a5568;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Contenu principal */
+.conference-content-main {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.content-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.content-section {
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 2rem;
+}
+
+.content-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.content-section h2 {
+  font-size: 1.8rem;
+  color: #2d3748;
+  margin: 0 0 1.5rem 0;
+  font-weight: bold;
+  position: relative;
+}
+
+.content-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: -0.5rem;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(135deg, var(--main-color), var(--second-color));
+  border-radius: 2px;
+}
+
+.content-text {
+  font-size: 1rem;
+  color: #4a5568;
+  line-height: 1.8;
+}
+
+/* Grille des intervenants */
+.speakers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.speaker-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+  border-radius: 12px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.speaker-card:hover {
+  border-color: var(--main-color);
+  transform: translateY(-2px);
+}
+
+.speaker-avatar {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--main-color), var(--second-color));
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.speaker-info h3 {
+  margin: 0;
+  color: #2d3748;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Grille des organisateurs */
+.stakeholders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.stakeholder-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: #f7fafc;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.stakeholder-card:hover {
+  border-color: var(--main-color);
+  transform: translateY(-2px);
+  background: white;
+}
+
+.stakeholder-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.stakeholder-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stakeholder-initials {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--main-color), var(--second-color));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.stakeholder-info h3 {
+  margin: 0 0 0.5rem 0;
+  color: #2d3748;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.stakeholder-job {
+  margin: 0;
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+/* Informations de localisation */
+.location-info {
+  background: #f7fafc;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border-left: 4px solid var(--main-color);
+}
+
+.location-info p {
+  margin: 0.5rem 0;
+  color: #4a5568;
+  font-size: 1rem;
+}
+
+/* États de chargement et d'erreur */
+.loading,
+.error-message {
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e2e8f0;
+  border-top: 4px solid var(--main-color, #667eea);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.error-message h2 {
+  color: #e53e3e;
+  margin-bottom: 1rem;
+}
+
+.back-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--main-color, #667eea), var(--second-color, #764ba2));
+  color: white;
+  text-decoration: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .conference-title {
+    font-size: 2rem;
+  }
+
+  .conference-meta-large {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .conference-header-content {
+    padding: 1.5rem;
+  }
+
+  .conference-content-main {
+    padding: 1.5rem;
+  }
+
+  .speakers-grid,
+  .stakeholders-grid {
+    grid-template-columns: 1fr;
+  }
+}
